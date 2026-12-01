@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HLM">
+  <rect width="64" height="64" fill="#14344e"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#c4a056" stroke-width="2"/>
+  <path d="M32 12 L40 26 L54 32 L40 38 L32 52 L24 38 L10 32 L24 26 Z" fill="none" stroke="#b44a32" stroke-width="1.4"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#faf4e8">H</text>
+</svg>
